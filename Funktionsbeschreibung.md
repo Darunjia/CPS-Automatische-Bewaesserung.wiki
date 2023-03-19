@@ -1,1 +1,2 @@
-F
+Das Gerät beobachtet den Füllstand des angehängten Wassertanks und zeigt diesen mittels einer farbigen LED-Leuchte in drei Stufen an. Des Weiteren beobachtet das Gerät die Bodenfeuchtigkeit des angehängten Saatgutbehälters und schaltet bei Unterschreiten einer festgelegten Bodenfeuchtigkeit eine Pumpe hinzu, die 5 Sekunden lang bewässert und anschließend 5 Minuten lang ruht, damit das gepumpte Wasser sich verteilen kann und es zu keiner Überbewässerung kommt.
+Der User kann das Gerät per USB-B Kabel an einen PC verbinden und sich mittels der zur Verfügung gestellten Anwendung den Füllstand des Wassertanks und die gemessene Bodenfeuchtigkeit anzeigen lassen.
